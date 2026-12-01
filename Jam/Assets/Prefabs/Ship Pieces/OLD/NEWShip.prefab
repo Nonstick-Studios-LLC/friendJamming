@@ -20162,18 +20162,18 @@ MonoBehaviour:
   MaxVerticalAccelerationIncrements: 2
   angularDamping: 1
   velocityDamping: 0.5
-  totalMaxSpeed: 25
-  backPropellerForwardForce: 25
-  damagedBackPropellerForwardForce: 12.5
+  totalMaxSpeed: 100
+  backPropellerForwardForce: 48
+  damagedBackPropellerForwardForce: 24
   backPropellerContributesToReverse: 0
-  sidePropellersForwardForce: 12.5
-  damagedSidePropellersForwardForce: 6.25
-  floaterUpwardForce: 25
-  damagedFloaterUpwardForce: 12.5
-  floaterDownwardForce: 25
-  damagedFloaterDownwardForce: 12.5
-  maxHorizontalTurnForce: 5
-  damagedMaxHorizontalTurnFoce: 2.5
+  sidePropellersForwardForce: 12
+  damagedSidePropellersForwardForce: 6
+  floaterUpwardForce: 36
+  damagedFloaterUpwardForce: 18
+  floaterDownwardForce: 36
+  damagedFloaterDownwardForce: 18
+  maxHorizontalTurnForce: 12
+  damagedMaxHorizontalTurnFoce: 6
   leftPropeller: {fileID: 3400377958567953729}
   rightPropeller: {fileID: 7896301250943802916}
   backPropeller: {fileID: 6293874089295466696}
