@@ -300,8 +300,8 @@ MonoBehaviour:
   standardCrosshairColor: {r: 0, g: 0, b: 0, a: 1}
   interactableCrosshair: 42
   interactableCrosshairColor: {r: 1, g: 0.8431373, b: 0, a: 1}
-  sightDistance: 10
-  secondsToReelIn: 2
+  sightDistance: 4
+  secondsToReelIn: 1
   PickupPoint: {fileID: 6818088809401137259}
   lm:
     serializedVersion: 2
@@ -357,9 +357,9 @@ MonoBehaviour:
   baseLandMovementSpeed: 2
   fullJumpHeight: 1.5
   timeToMaxAcceleration: 0.125
-  maxAccelerationMultiplier: 1.125
+  maxAccelerationMultiplier: 1
   landGravity: -10
-  sightDistance: 10
+  sightDistance: 4
 --- !u!114 &51936099071377827
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -374,11 +374,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaterMovement
   baseWaterMovementSpeed: 1.5
   maxWaterMovementSpeed: 10
-  maxWaterVerticalSpeed: 2
+  maxWaterVerticalSpeed: 10
   timeToMaxAcceleration: 0.125
-  maxAccelerationMultiplier: 1.175
-  ascentWaterMovementSpeed: 1
-  descentWaterMovementSpeed: 1
+  maxAccelerationMultiplier: 0.75
+  ascentWaterMovementSpeed: 0.75
+  descentWaterMovementSpeed: 0.75
   waterGravity: 0
   descending: 0
 --- !u!65 &1228966893350204436
