@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: OxygenBattery
   m_EditorClassIdentifier: Assembly-CSharp::ItemScriptable
   itemName: Oxygen Battery
+  canBeSold: 1
   sellPrice: 1
-  purchasePrice: 1
+  purchasePrice: 50
   isMcGuffin: 0
   visual: {fileID: 2935292588462759640, guid: b61fea6947ff5614099f3bb119d10efd, type: 3}
