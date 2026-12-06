@@ -2286,11 +2286,11 @@ Transform:
   m_GameObject: {fileID: 660498341519808706}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 4.252182, y: 5.485489, z: 0.9503901}
-  m_LocalScale: {x: 0.6032626, y: 0.90759224, z: 0.45735827}
+  m_LocalPosition: {x: 4.2521973, y: 5.485504, z: 0.95039123}
+  m_LocalScale: {x: 0.6032626, y: 0.9075923, z: 0.45735827}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 8487459280287035798}
+  m_Father: {fileID: 7866733112817494174}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!114 &4824596204096875515
 MonoBehaviour:
@@ -6176,6 +6176,41 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.0569434, y: 1, z: 1.2095258}
   m_Center: {x: -0.04110458, y: 0, z: -0.03722771}
+--- !u!1 &1273184121205923086
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7866733112817494174}
+  m_Layer: 0
+  m_Name: RotationParent
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7866733112817494174
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1273184121205923086}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3735277481374634631}
+  - {fileID: 8063730994164681626}
+  - {fileID: 357484525725448422}
+  - {fileID: 4003905771052088143}
+  m_Father: {fileID: 8487459280287035798}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1348564809173976340
 GameObject:
   m_ObjectHideFlags: 0
@@ -39242,11 +39277,11 @@ Transform:
   m_GameObject: {fileID: 6472171712079226971}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 4.252182, y: 5.485489, z: 0.9503901}
-  m_LocalScale: {x: 0.5072835, y: 0.7631944, z: 0.3845926}
+  m_LocalPosition: {x: 4.2521973, y: 5.485504, z: 0.95039123}
+  m_LocalScale: {x: 0.50728357, y: 0.76319444, z: 0.38459262}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 8487459280287035798}
+  m_Father: {fileID: 7866733112817494174}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!114 &8050550303309132740
 MonoBehaviour:
@@ -41309,11 +41344,84 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4504161191239368122}
-  - {fileID: 3735277481374634631}
-  - {fileID: 8063730994164681626}
-  - {fileID: 357484525725448422}
+  - {fileID: 7866733112817494174}
   m_Father: {fileID: 2805152807777826033}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6706683750223581164
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4003905771052088143}
+  - component: {fileID: 7751248497585567122}
+  m_Layer: 0
+  m_Name: PeriscopeCam
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4003905771052088143
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6706683750223581164}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.236, y: 5.5, z: 1.714}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7866733112817494174}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7751248497585567122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6706683750223581164}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineCamera
+  Priority:
+    Enabled: 0
+    m_Value: 0
+  OutputChannel: 1
+  StandbyUpdate: 2
+  m_StreamingVersion: 20241001
+  m_LegacyPriority: 0
+  Target:
+    TrackingTarget: {fileID: 0}
+    LookAtTarget: {fileID: 0}
+    CustomLookAtTarget: 0
+  Lens:
+    FieldOfView: 40
+    OrthographicSize: 10
+    NearClipPlane: 0.1
+    FarClipPlane: 5000
+    Dutch: 0
+    ModeOverride: 0
+    PhysicalProperties:
+      GateFit: 2
+      SensorSize: {x: 21.946, y: 16.002}
+      LensShift: {x: 0, y: 0}
+      FocusDistance: 10
+      Iso: 200
+      ShutterSpeed: 0.005
+      Aperture: 16
+      BladeCount: 5
+      Curvature: {x: 2, y: 11}
+      BarrelClipping: 0.25
+      Anamorphism: 0
+  BlendHint: 0
 --- !u!1 &6737159680084015998
 GameObject:
   m_ObjectHideFlags: 0
@@ -50119,11 +50227,11 @@ Transform:
   m_GameObject: {fileID: 8740103268872041761}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 4.252182, y: 5.485489, z: 0.013390064}
-  m_LocalScale: {x: 0.3706455, y: 0.5576261, z: 0.28100166}
+  m_LocalPosition: {x: 4.2521973, y: 5.485504, z: 0.013390988}
+  m_LocalScale: {x: 0.37064552, y: 0.5576261, z: 0.28100166}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 8487459280287035798}
+  m_Father: {fileID: 7866733112817494174}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!114 &1666277146115899843
 MonoBehaviour:
@@ -54862,6 +54970,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -5370885899300220962, guid: 9c5f542997322b84d8e00a04031293eb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3542596226701115308}
+    - targetCorrespondingSourceObject: {fileID: -5370885899300220962, guid: 9c5f542997322b84d8e00a04031293eb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 19040001644667450}
   m_SourcePrefab: {fileID: 100100000, guid: 9c5f542997322b84d8e00a04031293eb, type: 3}
 --- !u!1 &217593997258498199 stripped
 GameObject:
@@ -54889,6 +55000,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.019999994, y: 0.019999992, z: 0.01783106}
   m_Center: {x: -0.00000047683716, y: -2.0322205e-16, z: 0.0028600958}
+--- !u!114 &19040001644667450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 217593997258498199}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7a11ac193de1b5458b56ee423f1be5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PeriscopeController
+  periscopeCam: {fileID: 7751248497585567122}
+  playerCam: {fileID: 0}
+  rotationSpeed: 20
 --- !u!4 &3601035065022908578 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 9c5f542997322b84d8e00a04031293eb, type: 3}

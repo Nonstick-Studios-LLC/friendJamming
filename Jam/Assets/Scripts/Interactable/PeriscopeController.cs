@@ -9,7 +9,7 @@ public class PeriscopeController : MonoBehaviour, IInteractable
     [SerializeField] CinemachineCamera periscopeCam;
     [SerializeField] CinemachineCamera playerCam;
 
-    GameObject periscopeCamRotationParent;
+    public GameObject periscopeCamRotationParent;
     [SerializeField] float rotationSpeed;
 
     bool isRotating = false;
