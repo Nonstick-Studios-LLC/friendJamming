@@ -16,6 +16,16 @@ public class Treasure : Pickup, IInteractable
         StartCoroutine(Bandaid());
     }
 
+    public new void EnterHover()
+    {
+        PublicEvents.TreasureHoverCalled(itemData.GetName(), itemData.GetSellPrice().ToString());
+    }
+
+    public new void ExitHover()
+    {
+        PublicEvents.TreasureHoverCanceled();
+    }
+
     public void SetItemScriptableStatus(ItemScriptable data)
     {
         Debug.Log("Called on " + gameObject.name);

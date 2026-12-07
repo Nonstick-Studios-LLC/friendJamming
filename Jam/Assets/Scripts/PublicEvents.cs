@@ -42,4 +42,7 @@ public static class PublicEvents
     public static Action<EndStateManager.EndType> CallEndState;
     public static Action<IInteractable> InteractOverride;
 
+    public static Action<string, string> TreasureHoverCalled;
+    public static Action TreasureHoverCanceled;
+
 }
