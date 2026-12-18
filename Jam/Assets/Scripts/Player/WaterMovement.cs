@@ -23,6 +23,11 @@ public class WaterMovement : Movement
     [SerializeField] private float ascentWaterMovementSpeed = .5f;
     [SerializeField] private float descentWaterMovementSpeed = 1.2f;
     [SerializeField] private float waterGravity = -4f;
+
+    [Space(5)]
+
+    [SerializeField] float ascentAndDescentSpeed = 1.5f;
+
     private float accelleration = 1f;
     private Coroutine shiftHold;
     private float yAdjustment;
@@ -40,7 +45,6 @@ public class WaterMovement : Movement
     private float magicNumber = 2f;
 
     private bool holdingOtherYAffecter = false;
-
 
     /// <summary>
     /// Grabs initial references and sets initial variables
@@ -62,7 +66,6 @@ public class WaterMovement : Movement
         rb = GetComponent<Rigidbody>();
         rb.useGravity = false;
         rb.linearVelocity = new Vector3(rb.linearVelocity.x, rb.linearVelocity.y * .5f, rb.linearVelocity.z);
-
     }
 
     /// <summary>
@@ -90,8 +93,6 @@ public class WaterMovement : Movement
         Vector3 newValue = ((pc.CameraRotationPoint.forward * moveVector.y) + (pc.CameraRotationPoint.right * moveVector.x)) * baseWaterMovementSpeed * 100f * accelleration * Time.fixedDeltaTime;
 
         movementValue = newValue;
-
-
     }
 
     /// <summary>
@@ -125,10 +126,13 @@ public class WaterMovement : Movement
             movementValue.y *= accelleration;*/
 
             Vector3 horizontalMovement = Vector3.ClampMagnitude(movementValue.WithY(0),maxWaterMovementSpeed);
-            float y = Mathf.Clamp(rb.linearVelocity.y, -maxWaterVerticalSpeed, maxWaterVerticalSpeed);
+
+            //squashed ascent and descent speed into one variable for the sake of simplicity, but i can change this if design wants
+            float y = Mathf.Clamp(-pc.CameraRotationPoint.rotation.x * ascentAndDescentSpeed, -maxWaterVerticalSpeed, maxWaterVerticalSpeed);
 
             rb.linearVelocity = horizontalMovement.WithY(y);
         }
+        
         // Otherwise, apply gravity
         else
         {
