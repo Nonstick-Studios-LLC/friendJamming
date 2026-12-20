@@ -141,7 +141,7 @@ public class TetherManager : Singleton<TetherManager>
             // Push the new corner slightly off the collider surface so future linecasts don't immediately hit it
             Vector3 wrapPoint = hit.point + hit.normal * surfaceOffset * 1.1f;
             ropeNodes.Insert(idx2, wrapPoint);
-            Debug.Log("new tether point");
+            //Debug.Log("new tether point");
 
         }
 
@@ -162,7 +162,7 @@ public class TetherManager : Singleton<TetherManager>
             if (!ifHit)
             {
                 ropeNodes.RemoveAt(i+1); // remove b
-                Debug.Log("deleting tether point");
+               // Debug.Log("deleting tether point");
                 return; // oh but what if it returns before we got them all? uhh this functions running every frame. its ok lil bro bro.
             }
         }
@@ -179,7 +179,7 @@ public class TetherManager : Singleton<TetherManager>
 
             if(StaticUtilities.ManhattanDistance(a,b) < 0.1f)
             {
-                Debug.Log("deleting similar nodes");
+                Debug.Log("deleting similar tether nodes");
                 ropeNodes.RemoveAt(i + 1);
                 return; // oh but what if it returns before we got them all? uhh this functions running every frame. its ok lil bro bro.
             }
